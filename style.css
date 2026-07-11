@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+    background-color: #182042;
+    text-align: center;
+}
+.container{
+    display: flex;
+    justify-content: space-evenly;
+}
+h1{
+    color: white;
+    font-weight: 900;
+    font: 5rem sans-serif;
+}
+h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f8475f;
+    background-color: black;
+    border-radius: 10px;
+    font: 100px sans-serif;
+    height: 200px;
+    width: 300px;
+    margin: 50px 0 50px 0;
+}
+.buttons{
+    display: flex;
+    justify-content: space-between;
+}
+button{
+    border: 2px solid white;
+    border-radius: 6px;
+    background-color: #182042;
+    padding: 8%;
+    color: white;
+    font: 30px sans-serif;
+    cursor: pointer;
+}
